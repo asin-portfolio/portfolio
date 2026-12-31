@@ -1,0 +1,11 @@
+
+.project-status.upcoming {
+    background: rgba(234, 179, 8, 0.15);
+    color: #facc15;
+}
+
+.project-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}

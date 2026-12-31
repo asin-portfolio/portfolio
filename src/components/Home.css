@@ -1,0 +1,113 @@
+
+/* Home Section */
+.home {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #0f172a, #1e1b4b, #312e81);
+    font-family: 'Poppins', Arial, sans-serif;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Main Heading */
+.home h1 {
+    font-size: 55px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 10px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.home h1 span {
+    color: #38bdf8;
+}
+
+/* Sub Heading */
+.home h2 {
+    font-size: 28px;
+    font-weight: 500;
+    color: #a5b4fc;
+    margin-bottom: 20px;
+}
+
+/* Paragraph */
+.home p {
+    max-width: 650px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #cbd5e1;
+    margin: 10px 0;
+}
+
+/* Contact Button */
+.home button {
+    margin-top: 25px;
+    padding: 14px 35px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(45deg, #2563eb, #7c3aed);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(59, 130, 246, 0.3);
+}
+
+/* Button Hover */
+.home button:hover {
+    transform: translateY(-5px);
+    background: linear-gradient(45deg, #7c3aed, #2563eb);
+    box-shadow: 0 8px 25px rgba(124, 58, 237, 0.5);
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .home h1 {
+        font-size: 36px;
+    }
+
+    .home h2 {
+        font-size: 23px;
+    }
+
+    .home p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .home h1 {
+        font-size: 30px;
+    }
+
+    .home h2 {
+        font-size: 20px;
+    }
+
+    .home p {
+        font-size: 14px;
+    }
+
+    .home button {
+        padding: 12px 25px;
+    }
+}
