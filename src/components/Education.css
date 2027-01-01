@@ -1,25 +1,163 @@
 
+/* Education Section */
+.education {
+    width: 100%;
+    padding: 70px 20px;
+    background-color: #f8f4ff;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Education Heading */
+.education-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.education-heading h2 {
+    font-size: 36px;
+    color: #6a1b9a;
+    margin-bottom: 15px;
+}
+
 .education-heading h2 span {
-    color: #ffffff;
+    color: #a64ac9;
 }
 
+.education-subtitle {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Education Container */
+.education-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Education Card */
+.education-card {
+    background-color: #ffffff;
+    padding: 30px 25px;
+    border-radius: 18px;
+    text-align: center;
+    border: 1px solid #eadcf5;
+    box-shadow: 0 5px 20px rgba(106, 27, 154, 0.10);
+    transition: all 0.3s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(106, 27, 154, 0.18);
+    border-color: #b47acb;
+}
+
+/* Education Icon */
 .education-icon {
-    font-size: 40px;
+    font-size: 45px;
     margin-bottom: 20px;
+    transition: transform 0.3s ease;
 }
 
-.education-tag {
-    display: inline-block;
-    margin-top: 18px;
-    padding: 8px 18px;
-    border-radius: 20px;
-    background: rgba(56, 189, 248, 0.15);
-    color: #38bdf8;
+.education-card:hover .education-icon {
+    transform: scale(1.15);
+}
+
+/* Education Title */
+.education-card h3 {
+    color: #6a1b9a;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+/* Institution Name */
+.education-card h4 {
+    color: #8e44ad;
+    font-size: 17px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+/* Education Description */
+.education-card p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* University Details */
+.education-card .university {
+    color: #7b1fa2;
     font-size: 14px;
     font-weight: bold;
+    background-color: #f8f0fc;
+    padding: 10px;
+    border-radius: 8px;
 }
 
-.education-card .university {
-    color: #38bdf8;
-    font-weight: 500;
+/* Education Tag */
+.education-tag {
+    display: inline-block;
+    background-color: #f3e5f5;
+    color: #7b1fa2;
+    padding: 9px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Responsive Design - Tablets */
+@media (max-width: 900px) {
+    .education-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .education-card:last-child {
+        grid-column: 1 / -1;
+        max-width: 500px;
+        width: 100%;
+        justify-self: center;
+    }
+}
+
+/* Responsive Design - Mobile */
+@media (max-width: 600px) {
+    .education {
+        padding: 50px 15px;
+    }
+
+    .education-heading h2 {
+        font-size: 28px;
+    }
+
+    .education-subtitle {
+        font-size: 15px;
+    }
+
+    .education-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .education-card {
+        padding: 25px 20px;
+    }
+
+    .education-card:last-child {
+        grid-column: auto;
+    }
+
+    .education-card h3 {
+        font-size: 20px;
+    }
+
+    .education-icon {
+        font-size: 40px;
+    }
 }

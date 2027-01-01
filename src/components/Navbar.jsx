@@ -1,4 +1,8 @@
+
+import React from "react";
 import { Link } from "react-router-dom";
+import "./Navbar.css";
+
 function Navbar() {
     return (
         <div>
@@ -9,9 +13,9 @@ function Navbar() {
                 <Link to="/project">Project</Link>
                 <Link to="/education">Education</Link>
                 <Link to="/skill">Skill</Link>
-
             </nav>
         </div>
-    )
+    );
 }
+
 export default Navbar;

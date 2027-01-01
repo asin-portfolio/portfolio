@@ -2,53 +2,74 @@
 import "./Home.css";
 
 function Home() {
+    const scrollToSection = (id) => {
+        document.getElementById(id)?.scrollIntoView({
+            behavior: "smooth"
+        });
+    };
+
     return (
-        <section className="home">
+        <section className="home" id="home">
 
-            <div className="home-content">
+            <div className="home-container">
 
-                <h3>Hello, Welcome to My Portfolio</h3>
+                {/* Home Content */}
+                <div className="home-content">
 
-                <h1>
-                    Hi, I'm <span>Asin</span>
-                </h1>
+                    <h3>Hello, Welcome to My Portfolio</h3>
 
-                <h2>BCA Student | Aspiring Web Developer</h2>
+                    <h1>
+                        Hi, I'm <span>Asin</span>
+                    </h1>
 
-                <p>
-                    I'm a BCA student passionate about technology,
-                    creativity, and programming. I enjoy learning
-                    new technologies and creating modern websites
-                    using HTML, CSS, JavaScript, and React.
-                </p>
+                    <h2>
+                        BCA Student | Aspiring Web Developer
+                    </h2>
 
-                <p>
-                    My goal is to improve my technical skills
-                    and become a successful web developer.
-                </p>
+                    <p>
+                        I'm a BCA student passionate about technology,
+                        creativity, and programming. I enjoy learning
+                        new technologies and creating modern websites
+                        using HTML, CSS, JavaScript, and React.
+                    </p>
 
-                <div className="home-buttons">
+                    <p>
+                        My goal is to improve my technical skills
+                        and become a successful web developer.
+                    </p>
 
-                    <button
-                        type="button"
-                        onClick={() => {
-                            document.getElementById("contact")
-                                ?.scrollIntoView({ behavior: "smooth" });
-                        }}
-                    >
-                        Contact Me
-                    </button>
+                    {/* Buttons */}
+                    <div className="home-buttons">
 
-                    <button
-                        type="button"
-                        className="about-btn"
-                        onClick={() => {
-                            document.getElementById("about")
-                                ?.scrollIntoView({ behavior: "smooth" });
-                        }}
-                    >
-                        About Me
-                    </button>
+                        <button
+                            type="button"
+                            className="contact-btn"
+                            onClick={() => scrollToSection("contact")}
+                        >
+                            Contact Me
+                        </button>
+
+                        <button
+                            type="button"
+                            className="about-btn"
+                            onClick={() => scrollToSection("about")}
+                        >
+                            About Me
+                        </button>
+
+                    </div>
+
+                </div>
+
+                {/* Profile Image */}
+                <div className="home-image">
+
+                    <div className="image-circle">
+                        <img
+                            src="/images/me.jpg"
+                            alt="Asin - Profile"
+                        />
+                    </div>
 
                 </div>
 

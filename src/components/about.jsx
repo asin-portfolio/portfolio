@@ -4,28 +4,33 @@ import "./About.css";
 
 function About() {
     return (
-        <section className="about">
-            <h2>About me</h2>
+        <section className="about" id="about">
+            <div className="about-container">
 
-            <p>
-                I am a passionate and dedicated student
-                who loves learning new things.
-            </p>
+                <div className="about-content">
+                    <h1>About <span>Me</span></h1>
 
-            <h3>My Strengths</h3>
-            <p>Creativity, patience and teamwork.</p>
+                    <h2>I'm a Web Developer</h2>
 
-            <h3>My Goal</h3>
-            <p>To build a successful career and improve my skills.</p>
+                    <p>
+                        Hello! I'm a passionate and enthusiastic web developer
+                        who loves creating modern, responsive, and user-friendly
+                        websites.
 
-            <h3>My Interest</h3>
-            <p>Technology, coding and designing.</p>
+                        I enjoy learning new technologies and improving my
+                        programming skills. My goal is to build creative
+                        websites that provide a great user experience.
 
-            <img
+                        I'm interested in frontend development and enjoy
+                        working with HTML, CSS, JavaScript, and React.
+                    </p>
+                </div>
+                <img
                 src="/images/me.jpg"
-                alt="My profile"
-            />
-        </section>
+                alt="my profile"
+                />
+                </div>
+                 </section>        
     );
 }
 
