@@ -8,6 +8,7 @@ import Skill from "./components/skill";
 import Project from "./components/project";
 import Contact from "./components/Contact";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
+import Navbar from "./components/Navbar";
 function App() {
     return (
         <div>

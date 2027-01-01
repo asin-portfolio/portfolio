@@ -3,14 +3,15 @@ function Navbar() {
     return (
         <div>
             <nav>
-                <link to="/">Home</link>
-                 <link to="/about">About</link>
-                <link to="/contact">Contact</link>
-                <link to="/project">Project</link>
-                <link to="/education">Education</link>
-                <link to="/skill">skill</link>
+                <Link to="/">Home</Link>
+                <Link to="/about">About</Link>
+                <Link to="/contact">Contact</Link>
+                <Link to="/project">Project</Link>
+                <Link to="/education">Education</Link>
+                <Link to="/skill">Skill</Link>
 
             </nav>
         </div>
     )
 }
+export default Navbar;
